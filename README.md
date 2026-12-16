@@ -90,7 +90,6 @@ Pixel values were normalized using a Keras Rescaling layer.
 | Sea | 84.56% |
 | Street | 87.24% |
 
-## Project Files
 
 
 ## Project Files
@@ -101,6 +100,17 @@ Pixel values were normalized using a Keras Rescaling layer.
 - `training_accuracy_loss.png` – Training and validation performance plots.
 - `confusion_matrix.png` – Confusion matrix for test-set evaluation.
 - `prediction_samples.png` – Sample image predictions with confidence scores.
+
+## Visual Results
+
+### Training and Validation Accuracy/Loss
+![Training Accuracy and Loss](training_accuracy_loss.png)
+
+### Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
+
+### Sample Predictions
+![Prediction Samples](prediction_samples.png)
 
 
 ## How to Run
