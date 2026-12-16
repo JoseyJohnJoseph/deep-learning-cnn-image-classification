@@ -92,8 +92,16 @@ Pixel values were normalized using a Keras Rescaling layer.
 
 ## Project Files
 
-- `DL_Assignment_1_CNN.ipynb` – Complete implementation, training, evaluation, and visualizations.
+
+## Project Files
+
+- `DL_Assignment_1_CNN.ipynb` – Complete CNN implementation, training, evaluation, and visualizations.
 - `DL_Assignment1_CNN_Model.keras` – Saved trained CNN model.
+- `requirements.txt` – Python dependencies required to run the project.
+- `training_accuracy_loss.png` – Training and validation performance plots.
+- `confusion_matrix.png` – Confusion matrix for test-set evaluation.
+- `prediction_samples.png` – Sample image predictions with confidence scores.
+
 
 ## How to Run
 
