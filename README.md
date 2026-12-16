@@ -92,7 +92,7 @@ Pixel values were normalized using a Keras Rescaling layer.
 
 ## Project Files
 
-- `DL_Assignment1_CNN.ipynb` – Complete implementation, training, evaluation, and visualizations.
+- `DL_Assignment_1_CNN.ipynb` – Complete implementation, training, evaluation, and visualizations.
 - `DL_Assignment1_CNN_Model.keras` – Saved trained CNN model.
 
 ## How to Run
